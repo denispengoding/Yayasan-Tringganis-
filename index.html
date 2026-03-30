@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yayasan Trengganis Indonesia Raya</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#8B0000'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<header class="bg-primary text-white fixed w-full top-0 z-50 shadow-lg">
+  
+  <div class="flex items-center px-6 py-4">
+    
+    <div class="font-bold text-xl">
+      Trengganis
+    </div>
+
+    <!-- tombol ke kanan -->
+    <button class="md:hidden text-2xl ml-auto" onclick="toggleMenu()">
+      ☰
+    </button>
+
+    <!-- menu desktop -->
+    <nav class="hidden md:block ml-auto">
+      <ul class="flex gap-6 font-medium">
+        <li><a href="#about" class="hover:text-gray-200">About</a></li>
+        <li><a href="#visi" class="hover:text-gray-200">Visi Misi</a></li>
+        <li><a href="#kegiatan" class="hover:text-gray-200">Kegiatan</a></li>
+        <li><a href="#donasi" class="hover:text-gray-200">Donasi</a></li>
+        <li><a href="#kontak" class="hover:text-gray-200">Kontak</a></li>
+        <li><a href="foto.html" class="text-blue-400 hover:text-blue-900">Kolaborasi</a></li>
+      </ul>
+    </nav>
+
+  </div>
+
+  <!-- mobile menu -->
+  <div id="mobileMenu" class="hidden md:hidden w-full bg-primary px-6 pb-4">
+    <a href="#about" class="block py-2">About</a>
+    <a href="#visi" class="block py-2">Visi Misi</a>
+    <a href="#kegiatan" class="block py-2">Kegiatan</a>
+    <a href="#donasi" class="block py-2">Donasi</a>
+    <a href="#kontak" class="block py-2">Kontak</a>
+    <a href="foto.html" class="text-blue-400 hover:text-blue-900">Kolaborasi</a>
+  </div>
+
+</header>
+<!-- Hero -->
+<section class="pt-28 pb-16 bg-primary text-white text-center">
+  <h1 class="text-4xl font-bold mb-4">Peduli Sosial & Pendidikan</h1>
+  <p class="max-w-2xl mx-auto mb-6">
+    Bersama Yayasan Trengganis Indonesia Raya, kita membangun masa depan melalui pendidikan, pelatihan, dan kepedulian sosial.
+  </p>
+  </section>
+
+<!-- About -->
+<section id="about" class="relative py-16">
+
+  <img src="img/p90.jpeg" class="absolute inset-0 w-full h-full object-cover" />
+
+  <div class="absolute inset-0 bg-black/50"></div>
+
+  <div class="relative max-w-5xl mx-auto p-6 text-white text-center">
+    <h2 class="text-3xl font-bold mb-4">Tentang Kami</h2>
+    <p class="leading-relaxed">
+      Yayasan Trengganis Indonesia Raya merupakan lembaga
+      sosial dan pendidikan yang berfokus pada
+      peningkatan kompetensi, profesionalisme, serta
+      pemberdayaan masyarakat dan lembaga pendidikan
+      melalui kegiatan pelatihan, pendampingan, dan
+      pengembangan kurikulum berbasis kebutuhan dunia
+      kerja.
+
+      Didirikan dengan semangat untuk membangun generasi
+      unggul, Yayasan Trengganis Indonesia Raya
+      terus berinovasi dalam menghubungkan dunia pendidikan
+      dengan dunia industri, serta mendukung
+      program pemerintah dalam peningkatan kompetensi SDM.
+    </p>
+  </div>
+
+</section>
+
+<!-- Visi Misi -->
+<section id="visi" class="bg-white py-10">
+  <div class="max-w-5xl mx-auto p-6 grid md:grid-cols-2 gap-6">
+    <div class="shadow-lg p-6 rounded-xl">
+      <h3 class="text-xl font-semibold text-primary mb-2">Visi</h3>
+      <p>Menjadi yayasan pendidikan dan sosial yang unggul, profesional, dan berdaya saing dalam mencetak sumber daya manusia berkualitas di era digital.</p>
+    </div>
+
+    <div class="shadow-lg p-6 rounded-xl">
+      <h3 class="text-xl font-semibold text-primary mb-2">Misi</h3>
+      <ul class="list-disc pl-5 space-y-1">
+        <li> Menyelenggarakan kegiatan pelatihan dan sertifikasi
+            berbasis kompetensi.</li>
+        <li>Mengembangkan kurikulum pendidikan yang
+relevan dengan kebutuhan dunia industri.</li>
+        <li>Meningkatkan kerja sama dengan lembaga
+pendidikan, pemerintah, dan swasta.</li>
+        <li>Mengembangkan sistem digital dan platform
+pembelajaran modern.</li>
+        <li>Mendorong pemberdayaan masyarakat melalui
+kegiatan sosial dan pendidikan.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="kegiatan" class="max-w-6xl mx-auto p-6">
+  <h2 class="text-3xl font-bold text-primary mb-10 text-center">
+    Kegiatan dan Pencapaian
+  </h2>
+
+  <!-- Baris atas (2) -->
+  <div class="grid md:grid-cols-2 gap-6 mb-6">
+    
+    <div class="bg-white p-5 rounded-xl shadow hover:shadow-xl transition">
+      <h3 class="font-semibold mb-3">
+        Penyusunan Kurikulum Berbasis Kompetensi (KBK)
+      </h3>
+      <ul class="list-disc pl-5 space-y-2">
+        <li>Menyusun dan mengembangkan kurikulum berbasis kompetensi sesuai standar industri.</li>
+        <li>Bekerja sama dengan beberapa SMK mitra di wilayah Bogor dan sekitarnya.</li>
+      </ul>
+    </div>
+
+    <div class="bg-white p-5 rounded-xl shadow hover:shadow-xl transition">
+      <h3 class="font-semibold mb-3">
+        Pendampingan Program Teaching Factory (TEFA)
+      </h3>
+      <ul class="list-disc pl-5 space-y-2">
+        <li>Mendampingi implementasi TEFA pada jurusan TKR, Multimedia, Akuntansi, dan Tata Busana.</li>
+        <li>Menyusun SOP kegiatan praktik industri dan kewirausahaan sekolah.</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Baris bawah (3) -->
+  <div class="grid md:grid-cols-3 gap-6">
+
+    <div class="bg-white p-5 rounded-xl shadow hover:shadow-xl transition">
+      <h3 class="font-semibold mb-3">
+        Pelatihan Guru dan Siswa SMK
+      </h3>
+      <ul class="list-disc pl-5 space-y-2">
+        <li>Pelatihan berbasis kompetensi di bidang IT, permesinan, dan digital marketing.</li>
+        <li>Meningkatkan kemampuan guru dalam penyusunan perangkat ajar digital.</li>
+      </ul>
+    </div>
+
+    <div class="bg-white p-5 rounded-xl shadow hover:shadow-xl transition">
+      <h3 class="font-semibold mb-3">
+        Kolaborasi dengan LPK Trengganis
+      </h3>
+      <ul class="list-disc pl-5 space-y-2">
+        <li>Program pelatihan dan sertifikasi dengan industri dan LSP mitra.</li>
+        <li>Pengembangan pembelajaran berbasis proyek.</li>
+      </ul>
+    </div>
+
+    <div class="bg-white p-5 rounded-xl shadow hover:shadow-xl transition">
+      <h3 class="font-semibold mb-3">
+        Kegiatan Sosial dan Edukasi Masyarakat
+      </h3>
+      <ul class="list-disc pl-5 space-y-2">
+        <li>Seminar dan penyuluhan pendidikan bagi masyarakat.</li>
+        <li>Bantuan alat pendidikan dan program literasi digital.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- Donasi -->
+<section id="Donasi" class="bg-white text-center py-12">
+  <h2 class="text-3xl font-bold mb-4 text-primary">
+    Dukung Kami
+  </h2>
+  <p class="mb-6 text-gray-700">
+    Kontribusi Anda membantu pendidikan dan kesejahteraan masyarakat.
+  </p>
+  <a href="#" class="bg-primary text-white px-6 py-3 rounded-full font-semibold hover:bg-red-700 transition">
+    Donasi Sekarang
+  </a>
+</section>
+
+<!-- Kontak -->
+ <footer id="kontak" class="bg-primary text-white text-center p-6 mt-10">
+  
+  <h2 class="text-3xl font-bold mb-4">Kontak Kami</h2>
+
+  <p>Jl. H. Hamid, Kedung Waringin, Kota Bogor</p>
+  <p class="mt-2">© 2026 Yayasan Trengganis</p>
+
+  <div class="mt-6 relative inline-block">
+    
+    <div class="mt-6 flex justify-center items-center gap-6 relative">
+  
+  <!-- WA -->
+  <div class="relative">
+    <button onclick="toggleWA()" class="text-3xl hover:scale-110 transition">
+      <i class="fa-brands fa-whatsapp"></i>
+    </button>
+
+    <!-- Dropdown WA -->
+    <div id="waMenu" class="opacity-0 scale-95 pointer-events-none absolute left-1/2 -translate-x-1/2 bottom-full mb-3 bg-white text-black rounded-lg shadow-lg w-48 transition-all duration-200">
+
+      <a href="https://wa.me/62895333269770" class="block px-4 py-2 hover:bg-gray-100">
+        R. Joko Sarjanoko
+      </a>
+
+      <a href="https://wa.me/6285717027063" class="block px-4 py-2 hover:bg-gray-100">
+        Deviana Pradhita
+      </a>
+
+      <a href="https://wa.me/62895391436626" class="block px-4 py-2 hover:bg-gray-100">
+        Raihannah Khalishah
+      </a>
+
+    </div>
+  </div>
+
+  <!-- Email -->
+  <a href="mailto:lpktrengganis@gmail.com" class="text-3xl hover:scale-110 transition">
+    <i class="fa-solid fa-envelope"></i>
+  </a>
+
+  <!-- Instagram -->
+  <a href="https://instagram.com/yayasantrengganis_ir" target="_blank" class="text-3xl hover:scale-110 transition">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+
+</div>
+  </div>
+
+</footer>
+
+<script>
+function toggleWA() {
+  const menu = document.getElementById("waMenu");
+
+  if (menu.classList.contains("opacity-0")) {
+    menu.classList.remove("opacity-0", "scale-95", "pointer-events-none");
+    menu.classList.add("opacity-100", "scale-100");
+  } else {
+    menu.classList.add("opacity-0", "scale-95", "pointer-events-none");
+    menu.classList.remove("opacity-100", "scale-100");
+  }
+}
+</script>
+<script>
+function toggleMenu() {
+  const menu = document.getElementById("mobileMenu");
+  menu.classList.toggle("hidden");
+}
+</script>
+</body>
+</html>
